@@ -81,15 +81,11 @@ The interface includes:
 
 **Purpose:** Demonstrates the premium demo activation interaction.
 
-## 8. NOVA – Premium Access and Payment Interface
 
-**Screenshot:** `08-premium-payment-interface.png`
 
-Shows the premium access/payment-related interface, including the Pay and Watch experience.
 
-**Purpose:** Demonstrates the frontend presentation of the premium viewing access flow.
 
-## 9. Amazon DynamoDB – Playback Record
+## 8. Amazon DynamoDB – Playback Record
 
 **Screenshot:** `09-dynamodb-playback-record.png`
 
@@ -97,7 +93,7 @@ Shows the DynamoDB table containing the playback-related record and its status.
 
 **Purpose:** Demonstrates database-level evidence of the playback or premium access record.
 
-## 10. NOVA – Premium Video Playback
+## 9. NOVA – Premium Video Playback
 
 **Screenshot:** `10-premium-video-playback.png`
 
@@ -105,7 +101,7 @@ Shows the premium video playback interface.
 
 **Purpose:** Demonstrates the premium viewing experience in the NOVA application.
 
-## 11. CloudFront – Trusted Key Group
+## 10. CloudFront – Trusted Key Group
 
 **Screenshot:** `11-cloudfront-key-group.png`
 
@@ -113,7 +109,7 @@ Shows the CloudFront Trusted Key Group configuration.
 
 **Purpose:** Demonstrates the key group used to validate signed URL requests for restricted premium content.
 
-## 12. CloudFront – Distribution Overview
+## 11. CloudFront – Distribution Overview
 
 **Screenshot:** `12-cloudfront-distribution.png`
 
@@ -121,7 +117,7 @@ Shows the CloudFront distribution overview page.
 
 **Purpose:** Demonstrates the configured CloudFront distribution used by the NOVA platform.
 
-## 13. CloudFront – Public Key
+## 12. CloudFront – Public Key
 
 **Screenshot:** `13-cloudfront-public-key.png`
 
