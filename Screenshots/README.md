@@ -1,57 +1,146 @@
-# NOVA – AWS Screenshots and Configuration Evidence
+# NOVA – AWS Implementation Screenshots
 
-This folder contains screenshots demonstrating the AWS services, configurations, and implementation evidence for the NOVA Global Streaming Platform.
+This folder contains the actual implementation screenshots of the NOVA Global Streaming Platform.
 
-Each screenshot will include a brief explanation of:
+Each screenshot demonstrates the AWS infrastructure configuration, frontend functionality, authentication flow, and premium content delivery implementation.
 
-- AWS service or feature shown.
-- Configuration demonstrated.
-- Purpose of the configuration.
-- Role in the NOVA architecture.
+## 1. Amazon S3 – Bucket Structure
 
-## Screenshot Documentation
+**Screenshot:** `01-s3-bucket-structure.png`
 
-Screenshots will be organized and documented in the following sections as implementation evidence is added.
+Shows the NOVA S3 bucket and its frontend object structure.
 
-### 1. Amazon S3
+The bucket contains:
+- `index.html`
+- `static/`
+- `premium/`
 
-Evidence of frontend and premium media storage configuration.
+**Purpose:** Demonstrates how frontend static assets and premium video content are organized in Amazon S3.
 
-### 2. Amazon CloudFront
+## 2. Amazon CloudFront – Cache Behaviors
 
-Evidence of distribution configuration, origins, cache behaviors, and content delivery settings.
+**Screenshot:** `02-cloudfront-behaviors.png`
 
-### 3. CloudFront Origin Access Control
+Shows the CloudFront distribution cache behaviors:
+- Default behavior
+- Static content behavior
+- Premium content behavior
 
-Evidence of secure access between CloudFront and the S3 origin.
+**Purpose:** Demonstrates path-based content delivery and separate handling of public and premium resources.
 
-### 4. Amazon Cognito
+## 3. Amazon Cognito – App Client
 
-Evidence of User Pool, App Client, authentication configuration, and Hosted UI.
+**Screenshot:** `03-cognito-app-client.png`
 
-### 5. Amazon API Gateway
+Shows the Cognito User Pool App Client configuration.
 
-Evidence of HTTP API routes, JWT authorization, and CORS configuration.
+**Purpose:** Demonstrates the application authentication configuration, including the OAuth settings used by the NOVA frontend.
 
-### 6. AWS Lambda
+## 4. NOVA – Frontend Authentication Page
 
-Evidence of the `nova-premium-backend` function configuration.
+**Screenshot:** `04-frontend-signup-login.png`
 
-### 7. Amazon DynamoDB
+Shows the NOVA website authentication interface.
 
-Evidence of the `nova-premium-access` table configuration.
+Features include:
+- Create Account
+- Sign Up
+- Password input
+- Confirm Password
+- Show Password
+- Login interface
 
-### 8. CloudFront Premium Security
+**Purpose:** Demonstrates the user registration and login experience integrated with Amazon Cognito.
 
-Evidence of the public key, Trusted Key Group, and restricted `/premium/*` behavior.
+## 5. NOVA – Public Content
 
-## Important Notes
+**Screenshot:** `05-public-video-playback.png`
 
-- Only actual AWS console screenshots and genuine application test evidence will be added.
-- Sensitive information such as private keys, tokens, and credentials must be hidden.
-- Screenshots will be accompanied by clear technical explanations.
-- Unverified functionality will not be presented as successfully tested.
+Shows the NOVA public content page with a playable public video.
 
-## Purpose
+**Purpose:** Demonstrates public video delivery through the CloudFront distribution.
 
-This folder provides visual evidence of the AWS architecture and its configuration, making the NOVA project easier to understand and review.
+## 6. NOVA – Premium Secure Playback
+
+**Screenshot:** `06-premium-unlock-section.png`
+
+Shows the premium content section and premium unlock interface.
+
+**Purpose:** Demonstrates the frontend experience for accessing restricted premium content.
+
+## 7. NOVA – Premium Demo Activation
+
+**Screenshot:** `07-premium-demo-activation.png`
+
+Shows the premium unlock confirmation interface.
+
+The interface includes:
+- Premium Demo
+- Continue
+- Cancel
+
+**Purpose:** Demonstrates the premium demo activation interaction.
+
+## 8. NOVA – Premium Access and Payment Interface
+
+**Screenshot:** `08-premium-payment-interface.png`
+
+Shows the premium access/payment-related interface, including the Pay and Watch experience.
+
+**Purpose:** Demonstrates the frontend presentation of the premium viewing access flow.
+
+## 9. Amazon DynamoDB – Playback Record
+
+**Screenshot:** `09-dynamodb-playback-record.png`
+
+Shows the DynamoDB table containing the playback-related record and its status.
+
+**Purpose:** Demonstrates database-level evidence of the playback or premium access record.
+
+## 10. NOVA – Premium Video Playback
+
+**Screenshot:** `10-premium-video-playback.png`
+
+Shows the premium video playback interface.
+
+**Purpose:** Demonstrates the premium viewing experience in the NOVA application.
+
+## 11. CloudFront – Trusted Key Group
+
+**Screenshot:** `11-cloudfront-key-group.png`
+
+Shows the CloudFront Trusted Key Group configuration.
+
+**Purpose:** Demonstrates the key group used to validate signed URL requests for restricted premium content.
+
+## 12. CloudFront – Distribution Overview
+
+**Screenshot:** `12-cloudfront-distribution.png`
+
+Shows the CloudFront distribution overview page.
+
+**Purpose:** Demonstrates the configured CloudFront distribution used by the NOVA platform.
+
+## 13. CloudFront – Public Key
+
+**Screenshot:** `13-cloudfront-public-key.png`
+
+Shows the CloudFront public key configuration.
+
+**Purpose:** Demonstrates the public key used by CloudFront to verify signed URL signatures.
+
+---
+
+## Security Note
+
+Screenshots must not expose:
+- Private signing keys
+- Authentication tokens
+- Passwords
+- Sensitive credentials
+
+Only genuine AWS configuration screenshots and actual application testing evidence are included in this documentation.
+
+## Conclusion
+
+These screenshots provide visual evidence of the NOVA platform's AWS infrastructure, authentication integration, public content delivery, premium access interface, and CloudFront security configuration.
